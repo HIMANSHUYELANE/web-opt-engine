@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keep example templates)
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Puppeteer / runtime caches (downloaded during Render build)
+.cache/
+backend/.cache/
+
+# Production build outputs
+dist/
+dist-ssr/
+build/
+*.local
+
+# Vercel local artifacts
+.vercel/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

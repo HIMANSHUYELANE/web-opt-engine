@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-dark-950: #030712;
+  --color-dark-900: #0a0f1d;
+  --color-dark-800: #121829;
+  --color-dark-700: #1d243b;
+  --color-dark-600: #2c3554;
+  --color-brand-purple: #8b5cf6;
+  --color-brand-violet: #7c3aed;
+  --color-brand-teal: #14b8a6;
+  --color-brand-indigo: #6366f1;
+  --color-brand-pink: #ec4899;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Outfit', sans-serif;
+  background-color: #030712;
+  color: #f3f4f6;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Glassmorphism custom classes */
+.glass-panel {
+  background: rgba(18, 24, 41, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel-hover:hover {
+  transform: translateY(-2px);
+  border-color: rgba(139, 92, 246, 0.3);
+  box-shadow: 0 10px 30px -10px rgba(124, 58, 237, 0.35);
+}
+
+/* Custom score indicator pulse animations */
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.03);
+  }
+}
+
+.glow-pulse {
+  animation: pulseGlow 4s infinite ease-in-out;
+}
+
+/* Custom Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0f1d;
+}
+::-webkit-scrollbar-thumb {
+  background: #1d243b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2c3554;
+}
+
+/* Custom glowing badge */
+.badge-glow-red {
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.25);
+}
+.badge-glow-yellow {
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.25);
+}
+.badge-glow-green {
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.25);
+}
+
+/* Animated loader ring */
+@keyframes spinClock {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.loader-spin {
+  animation: spinClock 2s linear infinite;
+}
